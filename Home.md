@@ -59,6 +59,19 @@ function App() {
 
 11. Must add style for slide-hidden
 
-12. 
+12. Want indicators to show which slide we are currently on
+* Add functionality to Carousel.jsx
+* Add conditional className to check if slide is at current index on indicators.
+className={
+                slide === idx ? 'indicator' : 'indicator indicator-inactive'
+              }
+13. Add styling to class indicator-inactive.
+14. Control the slide that we are on, using indicators & arrows. Add two functions to Carousel.jsx inside export const Carousel 
+* nextSlide(), Take current slide value and add one to it, then call set slide function using that variable
+* prevSlide(), Take current slide value and remove one from it, then call set slide function using that variable
+
+15. We want the nextSlide & prevSlide functions to be called when we click on the arrows.
+* <BsArrowLeftCircleFill className="arrow arrow-left" onClick={prevSlide} />
+* <BsArrowRightCircleFill className="arrow arrow-right" onClick={nextSlide}/>
 
 
