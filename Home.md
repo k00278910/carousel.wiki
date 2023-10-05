@@ -43,6 +43,22 @@ function App() {
 7. Images are rendered, must add some styling to div in App.jsx that contains data.map & each image
 * <div className='carousel'> & <img src={item.src} alt={item.alt} key={idx} className='slide'/>
 * Edit carousel.css
-* Import 
-8. 
+
+8. Import arrows & indicators to carousel.jsx
+* <BsArrowLeftCircleFill /> & <BsArrowLeftCircleFill />
+* Add indicators using <span>
+
+9. Must style arrow & indicator elements in Carousel.jsx to become visible
+* Add classNames arrows, indicators
+* Now add styling for elements in Carousel.css
+
+10. Must now add functionality to the arrow & indicator components to enforce movement of slides
+* Import the use state hook in Carousel.jsx* import React,{useState} from "react"
+* Set the variable and state for slides * const [slide,setSlide] 
+* Add conditional classname to only show slide at current index. className={slide === idx ? 'slide' : 'slide slide-hidden'}
+
+11. Must add style for slide-hidden
+
+12. 
+
 
