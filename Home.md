@@ -83,3 +83,11 @@ className={
  if slide image is equal to zero, wrap it around to final image
     setSlide(slide === 0 ? data.length - 1 : slide - 1)
 
+17. Add functionality to indicators, current page when pressed
+* Add function to "indicators" onClick 
+It must set slide to index of button that has been clicked
+onClick={() => setSlide(idx)}
+
+18. Center carousel on page.
+* Add to App.css
+
