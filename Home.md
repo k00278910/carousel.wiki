@@ -74,4 +74,12 @@ className={
 * <BsArrowLeftCircleFill className="arrow arrow-left" onClick={prevSlide} />
 * <BsArrowRightCircleFill className="arrow arrow-right" onClick={nextSlide}/>
 
+16. Must limit the amount of slides on display to amount of image elements. 
+* Add a conditional element for nextSlide & prevSlide functions.
+* If slide image is equal to max, wrap it around to first image & if slide image is equal to zero, wrap it around to final image
+
+ if slide image is equal to max, wrap it around to first image
+    setSlide(slide === data.length - 1 ? 0 : slide + 1)
+ if slide image is equal to zero, wrap it around to final image
+    setSlide(slide === 0 ? data.length - 1 : slide - 1)
 
