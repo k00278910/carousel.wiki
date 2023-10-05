@@ -26,3 +26,17 @@ function App() {
   )
 }
 
+5. Edit App.jsx
+* Take in the data prop (data property).  <Carousel data={slides} />
+
+6. Map through data items Carousel.jsx
+* export const Carousel = ({ data }) => {
+  // eslint-disable-next-line react/prop-types
+  return (
+    <div>
+      {data.map((item, idx) => {
+        // eslint-disable-next-line react/jsx-key
+        return <img src={item.src} alt={item.alt} key={idx} />
+      })}
+    </div>
+  )
