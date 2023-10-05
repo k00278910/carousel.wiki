@@ -40,3 +40,9 @@ function App() {
       })}
     </div>
   )
+7. Images are rendered, must add some styling to div in App.jsx that contains data.map & each image
+* <div className='carousel'> & <img src={item.src} alt={item.alt} key={idx} className='slide'/>
+* Edit carousel.css
+* Import 
+8. 
+
